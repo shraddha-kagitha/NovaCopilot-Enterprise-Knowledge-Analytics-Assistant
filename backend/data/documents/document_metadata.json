@@ -1,0 +1,42 @@
+[
+{
+"id": 1,
+"title": "HR Policies",
+"file": "hr.pdf",
+"category": "Human Resources",
+"summary": "Employee leave policies, performance reviews, promotion processes, compensation guidelines, grievance handling, probation rules, and performance improvement plans.",
+"preview": "Employees are entitled to annual leave based on company policy. Performance reviews are conducted periodically, and promotion decisions follow established review procedures."
+},
+{
+"id": 2,
+"title": "Security Policies",
+"file": "security.pdf",
+"category": "Security",
+"summary": "Password standards, MFA requirements, account lockout policies, access controls, compliance procedures, and security incident response guidelines.",
+"preview": "All employees must comply with password complexity requirements and multi-factor authentication controls. Access privileges are governed by enterprise security standards."
+},
+{
+"id": 3,
+"title": "IT Operations Framework",
+"file": "it_operations.pdf",
+"category": "IT Operations",
+"summary": "Incident management, backup strategies, disaster recovery planning, SLA definitions, infrastructure operations, and operational support procedures.",
+"preview": "Critical systems are governed by defined recovery objectives and operational procedures. Incident response workflows ensure business continuity."
+},
+{
+"id": 4,
+"title": "Project Management Guide",
+"file": "project_management.pdf",
+"category": "Project Management",
+"summary": "Project lifecycle management, stakeholder communication, escalation processes, governance standards, budgeting, and risk management practices.",
+"preview": "Projects follow defined planning, execution, monitoring, and closure phases. Escalation procedures ensure timely resolution of project risks."
+},
+{
+"id": 5,
+"title": "Engineering Standards",
+"file": "engineering.pdf",
+"category": "Engineering",
+"summary": "Code review standards, software development workflows, deployment practices, version control policies, and engineering governance requirements.",
+"preview": "Engineering teams must follow approved development workflows, code review requirements, and deployment standards before production releases."
+}
+]

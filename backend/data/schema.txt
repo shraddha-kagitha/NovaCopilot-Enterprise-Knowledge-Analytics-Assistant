@@ -1,0 +1,39 @@
+TABLE: departments
+- department_id (PK)
+- department_name
+- budget
+
+TABLE: employees
+- employee_id (PK)
+- name
+- email
+- department_id (FK -> departments.department_id)
+- manager_id
+- salary
+- joining_date
+- job_title
+- employment_level
+
+TABLE: projects
+- project_id (PK)
+- project_name
+- department_id (FK -> departments.department_id)
+- budget
+- start_date
+- end_date
+
+TABLE: project_assignments
+- assignment_id (PK)
+- employee_id (FK -> employees.employee_id)
+- project_id (FK -> projects.project_id)
+- role
+- allocation_percent
+
+TABLE: tickets
+- ticket_id (PK)
+- employee_id (FK -> employees.employee_id)
+- priority
+- status
+- category
+- created_at
+- resolved_at
